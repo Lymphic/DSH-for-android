@@ -1,13 +1,15 @@
 # DSH Mobile
 Android-приложение для локального запуска DeepSeek Harness (DSH) на телефоне без Termux. Внутри APK: Ubuntu 24.04 (arm64), Node.js 24.24.0, DSH 0.3.0-rc.4, pnpm 12.30.1 и PRoot. Интерфейс DSH открывается в WebView, сервер слушает только `127.0.0.1`.
 ## Скачать
-APK лежит в разделе Releases: [DSH-Mobile-1.0.0.apk](https://github.com/Lymphic/DSH-for-android/releases/download/v1.0.0/DSH-Mobile-1.0.0.apk).
+APK лежит в разделе Releases: [DSH-Mobile-1.0.1.apk](https://github.com/Lymphic/DSH-for-android/releases/download/v1.0.1/DSH-Mobile-1.0.1.apk).
 Размер около 355 МБ. Только `arm64-v8a`, Android 8.0 и новее.
+Версия 1.0.1 исправляет ошибку `ENOENT ... session.v4.jsonl.zstd`, которая возникала при сохранении сессии в 1.0.0.
 APK не хранится в обычных файлах репозитория, потому что GitHub отклоняет коммиты с файлами больше 100 МБ. Для установки нужен именно файл из Releases.
 Контрольная сумма SHA-256:
 ```text
-144B2586E19E1CF2B96A6EAB470F801F9003A74EE6DEC02FDCB2282D295449D6
+85716A03ACEBC3058C9DBACAD4007AD2CBADDE25FB9167BC8774846BEBE4AAF7
 ```
+## Установка
 ## Установка
 1. Скачайте APK из Releases на телефон и откройте его.
 2. Разрешите установку из неизвестных источников.
